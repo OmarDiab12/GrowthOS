@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\GrowthOS.Audit.Application\GrowthOS.Audit.Application.csproj" />
+    <ProjectReference Include="..\GrowthOS.Audit.Contracts\GrowthOS.Audit.Contracts.csproj" />
+    <ProjectReference Include="..\..\..\GrowthOS.BuildingBlocks\GrowthOS.BuildingBlocks.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

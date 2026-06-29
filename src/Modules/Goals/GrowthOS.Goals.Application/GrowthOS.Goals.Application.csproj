@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\GrowthOS.Goals.Domain\GrowthOS.Goals.Domain.csproj" />
+    <ProjectReference Include="..\GrowthOS.Goals.Contracts\GrowthOS.Goals.Contracts.csproj" />
+    <ProjectReference Include="..\..\..\GrowthOS.SharedKernel\GrowthOS.SharedKernel.csproj" />
+    <ProjectReference Include="..\..\..\GrowthOS.BuildingBlocks\GrowthOS.BuildingBlocks.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

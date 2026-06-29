@@ -1,0 +1,40 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.20.0'
+          cache: npm
+          cache-dependency-path: src/Web/growthos-web/package-lock.json
+
+      - name: Restore backend
+        run: dotnet restore GrowthOS.sln
+
+      - name: Build backend
+        run: dotnet build GrowthOS.sln --no-restore
+
+      - name: Test backend
+        run: dotnet test GrowthOS.sln --no-build
+
+      - name: Install frontend
+        working-directory: src/Web/growthos-web
+        run: npm ci
+
+      - name: Build frontend
+        working-directory: src/Web/growthos-web
+        run: npm run build

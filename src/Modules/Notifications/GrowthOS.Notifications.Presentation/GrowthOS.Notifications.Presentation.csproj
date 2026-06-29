@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\GrowthOS.Notifications.Application\GrowthOS.Notifications.Application.csproj" />
+    <ProjectReference Include="..\GrowthOS.Notifications.Contracts\GrowthOS.Notifications.Contracts.csproj" />
+    <ProjectReference Include="..\..\..\GrowthOS.BuildingBlocks\GrowthOS.BuildingBlocks.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

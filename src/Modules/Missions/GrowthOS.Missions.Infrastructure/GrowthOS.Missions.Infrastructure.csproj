@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\GrowthOS.Missions.Application\GrowthOS.Missions.Application.csproj" />
+    <ProjectReference Include="..\GrowthOS.Missions.Domain\GrowthOS.Missions.Domain.csproj" />
+    <ProjectReference Include="..\GrowthOS.Missions.Contracts\GrowthOS.Missions.Contracts.csproj" />
+    <ProjectReference Include="..\..\..\GrowthOS.BuildingBlocks\GrowthOS.BuildingBlocks.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.21" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

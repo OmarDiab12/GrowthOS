@@ -1,0 +1,68 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Modules\Activities\GrowthOS.Activities.Application\GrowthOS.Activities.Application.csproj" />
+    <ProjectReference Include="..\Modules\Activities\GrowthOS.Activities.Infrastructure\GrowthOS.Activities.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Activities\GrowthOS.Activities.Presentation\GrowthOS.Activities.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\AICoach\GrowthOS.AICoach.Application\GrowthOS.AICoach.Application.csproj" />
+    <ProjectReference Include="..\Modules\AICoach\GrowthOS.AICoach.Infrastructure\GrowthOS.AICoach.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\AICoach\GrowthOS.AICoach.Presentation\GrowthOS.AICoach.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Analytics\GrowthOS.Analytics.Application\GrowthOS.Analytics.Application.csproj" />
+    <ProjectReference Include="..\Modules\Analytics\GrowthOS.Analytics.Infrastructure\GrowthOS.Analytics.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Analytics\GrowthOS.Analytics.Presentation\GrowthOS.Analytics.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Audit\GrowthOS.Audit.Application\GrowthOS.Audit.Application.csproj" />
+    <ProjectReference Include="..\Modules\Audit\GrowthOS.Audit.Infrastructure\GrowthOS.Audit.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Audit\GrowthOS.Audit.Presentation\GrowthOS.Audit.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Billing\GrowthOS.Billing.Application\GrowthOS.Billing.Application.csproj" />
+    <ProjectReference Include="..\Modules\Billing\GrowthOS.Billing.Infrastructure\GrowthOS.Billing.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Billing\GrowthOS.Billing.Presentation\GrowthOS.Billing.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Goals\GrowthOS.Goals.Application\GrowthOS.Goals.Application.csproj" />
+    <ProjectReference Include="..\Modules\Goals\GrowthOS.Goals.Infrastructure\GrowthOS.Goals.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Goals\GrowthOS.Goals.Presentation\GrowthOS.Goals.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\GrowthMemory\GrowthOS.GrowthMemory.Application\GrowthOS.GrowthMemory.Application.csproj" />
+    <ProjectReference Include="..\Modules\GrowthMemory\GrowthOS.GrowthMemory.Infrastructure\GrowthOS.GrowthMemory.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\GrowthMemory\GrowthOS.GrowthMemory.Presentation\GrowthOS.GrowthMemory.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Identity\GrowthOS.Identity.Application\GrowthOS.Identity.Application.csproj" />
+    <ProjectReference Include="..\Modules\Identity\GrowthOS.Identity.Infrastructure\GrowthOS.Identity.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Identity\GrowthOS.Identity.Presentation\GrowthOS.Identity.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Journeys\GrowthOS.Journeys.Application\GrowthOS.Journeys.Application.csproj" />
+    <ProjectReference Include="..\Modules\Journeys\GrowthOS.Journeys.Infrastructure\GrowthOS.Journeys.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Journeys\GrowthOS.Journeys.Presentation\GrowthOS.Journeys.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Missions\GrowthOS.Missions.Application\GrowthOS.Missions.Application.csproj" />
+    <ProjectReference Include="..\Modules\Missions\GrowthOS.Missions.Infrastructure\GrowthOS.Missions.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Missions\GrowthOS.Missions.Presentation\GrowthOS.Missions.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Notifications\GrowthOS.Notifications.Application\GrowthOS.Notifications.Application.csproj" />
+    <ProjectReference Include="..\Modules\Notifications\GrowthOS.Notifications.Infrastructure\GrowthOS.Notifications.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Notifications\GrowthOS.Notifications.Presentation\GrowthOS.Notifications.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Profile\GrowthOS.Profile.Application\GrowthOS.Profile.Application.csproj" />
+    <ProjectReference Include="..\Modules\Profile\GrowthOS.Profile.Infrastructure\GrowthOS.Profile.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Profile\GrowthOS.Profile.Presentation\GrowthOS.Profile.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Progress\GrowthOS.Progress.Application\GrowthOS.Progress.Application.csproj" />
+    <ProjectReference Include="..\Modules\Progress\GrowthOS.Progress.Infrastructure\GrowthOS.Progress.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Progress\GrowthOS.Progress.Presentation\GrowthOS.Progress.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Reflections\GrowthOS.Reflections.Application\GrowthOS.Reflections.Application.csproj" />
+    <ProjectReference Include="..\Modules\Reflections\GrowthOS.Reflections.Infrastructure\GrowthOS.Reflections.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Reflections\GrowthOS.Reflections.Presentation\GrowthOS.Reflections.Presentation.csproj" />
+    <ProjectReference Include="..\Modules\Settings\GrowthOS.Settings.Application\GrowthOS.Settings.Application.csproj" />
+    <ProjectReference Include="..\Modules\Settings\GrowthOS.Settings.Infrastructure\GrowthOS.Settings.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Settings\GrowthOS.Settings.Presentation\GrowthOS.Settings.Presentation.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
